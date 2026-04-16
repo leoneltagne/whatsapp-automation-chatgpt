@@ -1,0 +1,5 @@
+contacts.json
+.env
+__pycache__/
+*.pyc
+pywhatkit_DB.text

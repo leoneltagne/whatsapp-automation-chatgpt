@@ -1,0 +1,12 @@
+{
+  "morning": [
+    "Bonjour {name}, je te souhaite une très belle journée ☀️",
+    "Hello {name}, que ta journée soit douce et productive ✨",
+    "Bonjour {name}, plein de bonnes ondes pour aujourd’hui 🌸"
+  ],
+  "evening": [
+    "Bonsoir {name}, j’espère que ta journée s’est bien passée 🌙",
+    "Bonsoir {name}, passe une belle soirée et repose-toi bien ✨",
+    "Bonsoir {name}, je t’envoie une pensée douce pour la soirée 🌙"
+  ]
+}
